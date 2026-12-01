@@ -120,6 +120,28 @@ body.max .panel.big{display:flex;flex:1}
 /*@SKIN@*/
 .chip.ok,.chip.warn{box-shadow:inset 0 0 0 1.5px #000}
 </style>
+<style id="unslop-pass">
+/* ===== UNSLOP PASS (dic 2026) · chrome callado, el color MIND solo en lo principal y en lo encendido ===== */
+:root{--q:#26222c;--qh:#2f2a36;--qt:#efe9f0;--qb:rgba(255,255,255,.1);--ease:cubic-bezier(.22,1,.36,1)}
+html.light{--q:#efedf2;--qh:#e6e3ea;--qt:#121015;--qb:rgba(18,16,21,.1)}
+button:not(.seg button),.bpm,.swing,select.sel,.val,.bval,.ddb,.dd{background:var(--q)!important;color:var(--qt)!important;box-shadow:inset 0 0 0 1px var(--qb)!important}
+button:not(.seg button):hover,select.sel:hover{background:var(--qh)!important;box-shadow:inset 0 0 0 1px var(--qb)!important}
+.seg{background:var(--q)!important;box-shadow:inset 0 0 0 1px var(--qb)!important}
+.seg button{background:transparent!important;color:var(--mu)!important}
+.tg.h,.tg.lk,.tg.m,.tg.s,button.ic,button.x,.dragb,button.tg{box-shadow:inset 0 0 0 1px var(--qb)!important}
+#__none__{background:var(--m-gr),linear-gradient(135deg,var(--m-a),var(--m-b))!important;color:var(--m-t)!important;box-shadow:inset 0 0 0 2px #000,3px 3px 0 var(--m-sh)!important}
+#__none__{background:var(--m-gr),linear-gradient(135deg,#fff,var(--m-a))!important;box-shadow:inset 0 0 0 2px #000,3px 3px 0 var(--m-sh)!important}
+button.on,.seg button.on,button.tg.on,.hbox.on,.chip.cur,button.active,button.sel{background:var(--m-b)!important;color:var(--m-t)!important;box-shadow:inset 0 0 0 1px rgba(0,0,0,.35)!important}
+button,select.sel,.dial,.c{transition:background-color .15s var(--ease),color .15s var(--ease),box-shadow .15s var(--ease),transform .12s var(--ease)!important}
+button:hover,select.sel:hover,.dial:hover,.c:hover{transform:none!important}
+button:active:not(:disabled){transform:scale(.97)!important}
+.dial.glow{box-shadow:none!important}
+.fld,.ptitle,.kl,.ititle{font-weight:600;letter-spacing:.08em}
+button{font-weight:700;letter-spacing:.04em}
+button:disabled{opacity:.35}
+small.none,.none{font-style:normal}
+/* ===== fin UNSLOP PASS ===== */
+</style>
 </head>
 <body>
 <div class="wrap" id="wrap">
